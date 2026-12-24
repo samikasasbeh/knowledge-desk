@@ -6,6 +6,25 @@ For a step by step trace of the data through the code, see the [workflow guide](
 
 The included collection is a fictional operations handbook for **Cedar Workspace**. It covers access, backups, incidents, and retention. Replace it with your own PDF, Markdown, or text files to use the same workflow on another subject.
 
+## What's included
+
+The project includes the following features. Each can be explored from the command line or in the linked source file.
+
+| Feature | What it does | Where to look |
+| --- | --- | --- |
+| Document loaders | Read PDF, Markdown, text files and web pages into LangChain documents. | [ingestion.py](knowledge_desk/ingestion.py) |
+| Text splitting | Divide documents into overlapping child chunks and larger parent passages. | [ingestion.py](knowledge_desk/ingestion.py) |
+| Embeddings | Convert chunks and queries into vectors using a local Sentence Transformers model or IBM watsonx. | [config.py](knowledge_desk/config.py) |
+| Vector store and search | Save vectors in Chroma and retrieve the closest chunks for a query. Use `search` to see the matches. | [index.py](knowledge_desk/index.py) |
+| Parent document retrieval | Find small chunks, then return their larger parent passages with `--parents`. | [index.py](knowledge_desk/index.py) |
+| RAG | Retrieve passages and give them to the chat model to answer a question with source references. Use `ask`. | [workflows.py](knowledge_desk/workflows.py) |
+| Prompts and chat history | Format system and human messages, and carry previous turns into follow-up questions with `chat`. | [workflows.py](knowledge_desk/workflows.py), [__main__.py](knowledge_desk/__main__.py) |
+| Chains and output parsers | Turn an answer into a structured brief with `brief`, or a list of labels with `topics`. | [workflows.py](knowledge_desk/workflows.py) |
+| Tool agent | Let the model choose document search or bounded arithmetic with `agent`. This requires a model that supports tool calling. | [agent.py](knowledge_desk/agent.py) |
+| Examples and diagrams | Explore the fictional Cedar Workspace handbook, five workflow diagrams and a step by step guide. | [documents](documents/), [diagrams](docs/architecture/), [workflow guide](docs/workflow-guide.md) |
+
+For example, `python -m knowledge_desk search "How long are backups kept?" --parents` shows the larger passages found for a question. `python -m knowledge_desk ask "How long are backups kept?"` generates an answer from the retrieved passages.
+
 ## 1. What the project does
 
 Knowledge Desk has two separate stages. **Indexing** prepares the documents once. **Question answering** searches that index each time you ask a question.
