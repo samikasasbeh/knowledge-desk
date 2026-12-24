@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 242" role="img" aria-labelledby="title">
+<title id="title">Sequential chain: turn an answer into a brief</title>
+<rect width="1120" height="242" rx="16" fill="#f1f5f9"/>
+<text x="24" y="36" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#0f172a">Sequential chain: turn an answer into a brief</text>
+<rect x="24" y="62" width="238" height="150" rx="12" fill="#ffffff" stroke="#94a3b8"/>
+<text x="40" y="94" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#075985">Question</text>
+<text x="40" y="124" font-family="Arial,sans-serif" font-size="16" fill="#334155">Start with a research</text>
+<text x="40" y="145" font-family="Arial,sans-serif" font-size="16" fill="#334155">question</text>
+<path d="M266 137 h27 m-8 -7 l8 7 -8 7" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="302" y="62" width="238" height="150" rx="12" fill="#ffffff" stroke="#94a3b8"/>
+<text x="318" y="94" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#075985">RAG chain</text>
+<text x="318" y="124" font-family="Arial,sans-serif" font-size="16" fill="#334155">Retrieve evidence and</text>
+<text x="318" y="145" font-family="Arial,sans-serif" font-size="16" fill="#334155">generate an answer</text>
+<path d="M544 137 h27 m-8 -7 l8 7 -8 7" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="580" y="62" width="238" height="150" rx="12" fill="#ffffff" stroke="#94a3b8"/>
+<text x="596" y="94" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#075985">Brief prompt</text>
+<text x="596" y="124" font-family="Arial,sans-serif" font-size="16" fill="#334155">Ask for summary, points</text>
+<text x="596" y="145" font-family="Arial,sans-serif" font-size="16" fill="#334155">and open questions</text>
+<path d="M822 137 h27 m-8 -7 l8 7 -8 7" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="858" y="62" width="238" height="150" rx="12" fill="#ffffff" stroke="#94a3b8"/>
+<text x="874" y="94" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#075985">JSON parser</text>
+<text x="874" y="124" font-family="Arial,sans-serif" font-size="16" fill="#334155">Return a Python</text>
+<text x="874" y="145" font-family="Arial,sans-serif" font-size="16" fill="#334155">dictionary</text>
+</svg>
